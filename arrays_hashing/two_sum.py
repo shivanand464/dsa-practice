@@ -1,5 +1,5 @@
 def two_sum(nums,target):
-    seen = { }
+    seen = {}
     for i in range(len(nums)):
         partner = target - nums[i]
         if partner in seen:
