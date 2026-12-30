@@ -23,7 +23,7 @@
 #              Mark the words already used so they're not grouped twice. 
 #              Time is about O(n² · k log k), because every pair is compared and each comparison sorts. 
 #              The hash-map version is better because the sorted word acts as a label, so each word is sorted once and placed directly into its group.
-# Redo: 25 Dec: solve from a blank file under 15 minutes, with no notes.
+# Redo: 30 Dec: solve from a blank file under 15 minutes, with no notes.
 
 def group_anagrams(words):
     seen = { }
