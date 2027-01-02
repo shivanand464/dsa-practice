@@ -26,7 +26,7 @@
 # Redo: 30 Dec: solve from a blank file under 15 minutes, with no notes.
 
 def group_anagrams(words):
-    seen = { }
+    seen = {}
     for s in words:
         key = "".join(sorted(s))
         if key not in seen:
@@ -35,4 +35,3 @@ def group_anagrams(words):
     return list(seen.values())
 
 print(group_anagrams(["eat","tea","tan","ate","nat","bat"]))
-
